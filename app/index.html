@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Family Ledger — Household Budget Planner</title>
+<meta name="description" content="Plan a household budget, track expenses and save toward goals — a planner that runs entirely in your browser, offline.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-mark" aria-hidden="true">$</div>
+    <div class="brand">
+      <h1>The Family Ledger</h1>
+      <p>Household budget planner &middot; Plan, track, save — all offline</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/" data-nav="home">Home</a>
+    <a href="#/budget" data-nav="budget">Budget</a>
+    <a href="#/expenses" data-nav="expenses">Expenses</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+    <a href="#/about" data-nav="about">About</a>
+  </nav>
+</header>
+
+<main id="app" class="page" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <strong>The Family Ledger</strong> — a household budget planner that runs entirely in
+    your browser. Your figures are stored on this device only; the site makes no network
+    requests and works offline. Figures shown are a fictional example household — replace
+    them with your own. This is a planning tool, not financial advice.
+  </div>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
